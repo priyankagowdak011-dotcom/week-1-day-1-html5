@@ -1,0 +1,155 @@
+
+/* General reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Mobile-first design */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f6f9;
+    color: #333;
+}
+
+/* Header */
+.header {
+    background-color: #172554;
+    color: white;
+    padding: 1.5rem 1rem;
+    text-align: center;
+}
+
+.header h1 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+/* Navigation */
+.navbar {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+}
+
+/* Hero section */
+.hero {
+    padding: 3rem 1rem;
+    text-align: center;
+    background-color: #dbeafe;
+}
+
+.hero h2 {
+    font-size: 1.7rem;
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    margin-bottom: 1.5rem;
+}
+
+.hero button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 0.8rem 1.5rem;
+    border-radius: 0.4rem;
+    cursor: pointer;
+}
+
+/* Cards */
+.cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    padding: 2rem 1rem;
+}
+
+.card {
+    background-color: white;
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+    text-align: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.card h3 {
+    color: #1d4ed8;
+    margin-bottom: 0.5rem;
+}
+
+/* About section */
+.about {
+    padding: 2rem 1rem;
+    text-align: center;
+}
+
+/* Footer */
+.footer {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 1.5rem 1rem;
+}
+
+/* Tablet breakpoint: 768px */
+@media (min-width: 768px) {
+    .header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1.5rem 2rem;
+    }
+
+    .header h1 {
+        margin-bottom: 0;
+    }
+
+    .navbar {
+        flex-direction: row;
+        gap: 1.5rem;
+    }
+
+    .hero {
+        padding: 4rem 2rem;
+    }
+
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 2rem;
+    }
+}
+
+/* Desktop breakpoint: 1200px */
+@media (min-width: 1200px) {
+    .header {
+        padding: 1.5rem 5%;
+    }
+
+    .hero {
+        padding: 5rem 10%;
+    }
+
+    .hero h2 {
+        font-size: 2.5rem;
+    }
+
+    .cards {
+        grid-template-columns: repeat(3, 1fr);
+        max-width: 75rem;
+        margin: auto;
+        padding: 3rem 1rem;
+    }
+
+    .about {
+        padding: 3rem 10%;
+    }
+}
