@@ -6,56 +6,80 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <meta name="description"
-          content="A simple HTML5 learning webpage">
+          content="Internship Task Manager helps students organize daily tasks, track progress and manage learning goals.">
 
-    <title>My HTML5 Website</title>
+    <meta name="author" content="Internship Task Manager">
+
+    <title>Internship Task Manager | Dashboard</title>
 </head>
 
 <body>
 
     <header>
-        <h1>Welcome to My Website</h1>
-        <p>Learning HTML5 Structure and Semantics</p>
+        <h1>Internship Task Manager</h1>
+        <p>Plan your work. Track your progress. Achieve your goals.</p>
     </header>
 
     <nav aria-label="Main navigation">
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#contact">Contact</a>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#tasks">My Tasks</a></li>
+            <li><a href="#progress">Progress</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
     </nav>
 
     <main id="home">
 
-        <section id="about">
-            <h2>About HTML5</h2>
-            <p>
-                HTML5 is used to create the structure
-                of web pages.
-            </p>
+        <section aria-labelledby="welcome-heading">
+            <h2 id="welcome-heading">Welcome to Your Dashboard</h2>
+            <p>Stay organized and make every learning day productive.</p>
         </section>
 
-        <article>
-            <h2>Why Learn HTML5?</h2>
-            <p>
-                HTML5 helps developers create structured
-                and accessible websites.
-            </p>
-        </article>
+        <section id="tasks" aria-labelledby="tasks-heading">
+            <h2 id="tasks-heading">My Daily Tasks</h2>
 
-        <aside>
-            <h2>Related Topics</h2>
-            <p>Learn CSS, JavaScript and React.</p>
+            <article>
+                <h3>Learn HTML5</h3>
+                <p>Build structured webpages using semantic HTML elements.</p>
+                <p>Status: Completed</p>
+            </article>
+
+            <article>
+                <h3>Practice CSS</h3>
+                <p>Learn Flexbox, Grid and responsive layouts.</p>
+                <p>Status: In Progress</p>
+            </article>
+
+            <article>
+                <h3>Practice JavaScript</h3>
+                <p>Understand ES6 features and interactive webpages.</p>
+                <p>Status: Pending</p>
+            </article>
+        </section>
+
+        <section id="progress" aria-labelledby="progress-heading">
+            <h2 id="progress-heading">Learning Progress</h2>
+            <p>Keep learning every day and track your improvements.</p>
+        </section>
+
+        <aside aria-label="Learning tips">
+            <h2>Learning Tip</h2>
+            <p>Practice coding daily and write clean, readable code.</p>
         </aside>
 
-        <section id="contact">
-            <h2>Contact</h2>
-            <p>Welcome to my learning project.</p>
+        <section id="about" aria-labelledby="about-heading">
+            <h2 id="about-heading">About This Project</h2>
+            <p>
+                Internship Task Manager is a learning project
+                developed to practice HTML5, CSS and JavaScript.
+            </p>
         </section>
 
     </main>
 
     <footer>
-        <p>&copy; 2026 My HTML5 Website</p>
+        <p>&copy; 2026 Internship Task Manager. All rights reserved.</p>
     </footer>
 
 </body>
