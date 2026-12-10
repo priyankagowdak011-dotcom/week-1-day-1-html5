@@ -153,3 +153,12 @@ body {
         padding: 3rem 10%;
     }
 }
+/* Interactive hover effects */
+.navbar a:hover {
+    color: #93c5fd;
+}
+
+.card:hover {
+    transform: translateY(-0.3rem);
+    transition: transform 0.3s ease;
+}
