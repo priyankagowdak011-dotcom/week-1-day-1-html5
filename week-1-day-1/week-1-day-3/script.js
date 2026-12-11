@@ -4,10 +4,17 @@
 // ==========================================
 
 // 1. var, let and const
+
+var internAge = 21;
 const internName = "Priyanka";
 let marks = 85;
 
+console.log("Age:", internAge);
+console.log("Name:", internName);
+console.log("Marks:", marks);
+
 // 2. Arrow function
+
 const greet = (name) => {
     return `Hello, ${name}! Welcome to JavaScript ES6+.`;
 };
@@ -23,9 +30,11 @@ console.log(greet(internName));
 
 // ES6+
 const add = (a, b) => a + b;
+
 console.log("Addition:", add(10, 20));
 
 // 4. Dataset
+
 const students = [
     { name: "Priya", marks: 85 },
     { name: "Rahul", marks: 72 },
@@ -34,6 +43,7 @@ const students = [
 ];
 
 // 5. filter() - find students who passed
+
 const passedStudents = students.filter(
     (student) => student.marks >= 40
 );
@@ -41,6 +51,7 @@ const passedStudents = students.filter(
 console.log("Passed Students:", passedStudents);
 
 // 6. map() - get student names
+
 const studentNames = students.map(
     (student) => student.name
 );
@@ -48,6 +59,7 @@ const studentNames = students.map(
 console.log("Student Names:", studentNames);
 
 // 7. reduce() - calculate total marks
+
 const totalMarks = students.reduce(
     (total, student) => total + student.marks,
     0
@@ -56,6 +68,7 @@ const totalMarks = students.reduce(
 console.log("Total Marks:", totalMarks);
 
 // 8. Object destructuring
+
 const student = {
     name: "Priyanka",
     course: "BCA",
@@ -69,6 +82,7 @@ console.log(`Course: ${course}`);
 console.log(`College: ${college}`);
 
 // 9. Array destructuring
+
 const colors = ["Red", "Blue", "Green"];
 
 const [firstColor, secondColor, thirdColor] = colors;
@@ -76,6 +90,7 @@ const [firstColor, secondColor, thirdColor] = colors;
 console.log(firstColor, secondColor, thirdColor);
 
 // 10. Interactive component using event listener
+
 const button = document.getElementById("greetButton");
 const message = document.getElementById("message");
 
